@@ -1,0 +1,6 @@
+body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; padding: 24px; background:#f5f7fb; }
+.container { max-width: 900px; margin: 0 auto; }
+h1 { margin-bottom: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.card { background: white; padding: 16px; border-radius: 12px; box-shadow: 0 6px 18px rgba(30,30,60,0.06); }
+.value { font-size: 28px; font-weight: 600; margin-top: 8px; }
